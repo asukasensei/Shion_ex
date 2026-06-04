@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and local tooling
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Runtime output and local storage
+.output/
+.storage/
+voice/output/
+*.lock
+*.tmp
+
+# Local configuration and secrets
+/config.json
+/example.json
+/direct_write_probe.txt
+/tmp_atomic.json
+/log.md
+config/config.json
+config/*.lock
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

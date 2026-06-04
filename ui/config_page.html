@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shion_ex Config</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: system-ui, sans-serif;
+        background: #f7f7f4;
+        color: #202124;
+      }
+      main {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 28px 20px;
+      }
+      h1 {
+        font-size: 26px;
+        margin: 0 0 18px;
+      }
+      section {
+        border-top: 1px solid #d6d7d2;
+        padding: 18px 0;
+      }
+      label {
+        display: grid;
+        gap: 6px;
+        margin: 12px 0;
+        font-size: 14px;
+      }
+      input,
+      textarea,
+      select {
+        box-sizing: border-box;
+        width: 100%;
+        border: 1px solid #b9bbb2;
+        border-radius: 6px;
+        padding: 9px 10px;
+        font: inherit;
+        background: white;
+      }
+      button {
+        border: 1px solid #1f5f5b;
+        border-radius: 6px;
+        padding: 9px 13px;
+        color: white;
+        background: #1f5f5b;
+        font: inherit;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Shion_ex Config</h1>
+      <section>
+        <label>LLM provider <input name="llm.provider" /></label>
+        <label>LLM model <input name="llm.model" /></label>
+        <label>LLM API key <input name="llm.api_key" type="password" /></label>
+      </section>
+      <section>
+        <label>TTS provider <input name="tts.provider" /></label>
+        <label>TTS model <input name="tts.model" /></label>
+        <label>TTS API key <input name="tts.api_key" type="password" /></label>
+      </section>
+      <section>
+        <label>Avatar model path <input name="avatar.model_path" /></label>
+        <label>Channel JSON <textarea name="channel" rows="5"></textarea></label>
+      </section>
+      <button type="button">Validate and Save</button>
+    </main>
+  </body>
+</html>

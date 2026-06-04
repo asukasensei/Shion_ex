@@ -1,0 +1,183 @@
+{
+  "avatar": {
+    "enabled": true,
+    "desktop_window": true,
+    "expression_dir": "avatar/character/expression",
+    "expressions": {
+      "angry": "angry.png",
+      "comfort": "comfort.png",
+      "concern": "comfort.png",
+      "happy": "happy.png",
+      "neutral": "normal.png",
+      "normal": "normal.png",
+      "sad": "sad.png",
+      "serious": "normal.png",
+      "shy": "shy.png",
+      "smile": "happy.png",
+      "soft_smile": "happy.png",
+      "surprise": "surprise.png",
+      "surprised": "surprise.png"
+    },
+    "fallback_expression": "normal",
+    "mode": "png",
+    "model_path": "",
+    "window": {
+      "click_through": true,
+      "drag_modifier": "shift",
+      "draggable": true,
+      "max_height": 720,
+      "max_width": 420,
+      "scale": 1.0,
+      "title": "Shion Avatar",
+      "transparent_background": true,
+      "transparent_color": "#ff00ff",
+      "x": 80,
+      "y": 80
+    }
+  },
+  "channels": {
+    "cli": {
+      "enabled": true,
+      "type": "cli"
+    }
+  },
+  "embedding": {
+    "api_key": "",
+    "dimension": 8,
+    "model": "mock-embedding",
+    "provider": "mock",
+    "timeout_s": 30,
+    "url": ""
+  },
+  "heartbeat": {
+    "enabled": true,
+    "frequency_max_s": 1800,
+    "frequency_min_s": 600,
+    "screencapture": {
+      "enabled": false,
+      "interval_s": 300
+    }
+  },
+  "llm_provider": {
+    "api_key": "",
+    "max_tokens": 1024,
+    "model": "mock-chat",
+    "provider": "mock",
+    "temperature": 0.7,
+    "timeout_s": 30,
+    "top_p": 1.0,
+    "url": ""
+  },
+  "persona": {
+    "mainagent_prompt_path": "config/mainagent.md"
+  },
+  "provider_defaults": {
+    "embedding": {
+      "qwen": {
+        "api_key": "",
+        "dimension": 1024,
+        "model": "text-embedding-v4",
+        "provider": "qwen",
+        "timeout_s": 30,
+        "url": "https://dashscope.aliyuncs.com/compatible-mode/v1/embeddings"
+      }
+    },
+    "llm": {
+      "deepseek": {
+        "api_key": "",
+        "max_tokens": 1024,
+        "model": "deepseek-chat",
+        "provider": "deepseek",
+        "temperature": 0.7,
+        "timeout_s": 30,
+        "top_p": 1.0,
+        "url": "https://api.deepseek.com/chat/completions"
+      },
+      "openai": {
+        "api_key": "",
+        "max_tokens": 1024,
+        "model": "gpt-4.1-mini",
+        "provider": "openai",
+        "temperature": 0.7,
+        "timeout_s": 30,
+        "top_p": 1.0,
+        "url": "https://api.openai.com/v1/chat/completions"
+      },
+      "qwen": {
+        "api_key": "",
+        "max_tokens": 1024,
+        "model": "qwen-plus",
+        "provider": "qwen",
+        "temperature": 0.7,
+        "timeout_s": 30,
+        "top_p": 1.0,
+        "url": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions"
+      }
+    },
+    "tts": {
+      "doubao": {
+        "api_key": "",
+        "model": "",
+        "output_dir": ".output/tts",
+        "provider": "doubao",
+        "response_format": "mp3",
+        "timeout_s": 30,
+        "url": "",
+        "voice": ""
+      },
+      "openai": {
+        "api_key": "",
+        "model": "gpt-4o-mini-tts",
+        "output_dir": ".output/tts",
+        "provider": "openai",
+        "response_format": "mp3",
+        "timeout_s": 30,
+        "url": "https://api.openai.com/v1/audio/speech",
+        "voice": "alloy"
+      },
+      "qwen": {
+        "api_key": "",
+        "model": "qwen-tts",
+        "output_dir": ".output/tts",
+        "provider": "qwen",
+        "response_format": "mp3",
+        "timeout_s": 30,
+        "url": "https://dashscope.aliyuncs.com/compatible-mode/v1/audio/speech",
+        "voice": "Cherry"
+      }
+    }
+  },
+  "skills": {
+    "root": "tools/skills"
+  },
+  "storage": {
+    "file_store": {
+      "encoding": "utf-8"
+    },
+    "root": ".storage",
+    "vector": {
+      "provider": "file"
+    }
+  },
+  "tools": {
+    "shell": {
+      "allow_dangerous": false,
+      "enabled": true,
+      "timeout_s": 30
+    },
+    "writable_roots": [
+      "."
+    ]
+  },
+  "tts": {
+    "api_key": "",
+    "model": "mock-tts",
+    "output_dir": ".output/tts",
+    "provider": "mock",
+    "response_format": "mp3",
+    "timeout_s": 30,
+    "tts_parallelism": 2,
+    "url": "",
+    "voice": "alloy"
+  }
+}
