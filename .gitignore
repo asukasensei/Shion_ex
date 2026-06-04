@@ -31,6 +31,7 @@ voice/output/
 /log.md
 config/config.json
 config/*.lock
+structure.md
 
 # OS/editor noise
 .DS_Store
